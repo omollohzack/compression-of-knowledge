@@ -1,0 +1,268 @@
+[
+  {
+    "sparsity": 0.0,
+    "packed_bytes": 3087428608,
+    "dense_bytes": 3087428608,
+    "packed_ratio_vs_dense": 1.0,
+    "perplexity": 16.651,
+    "ppl_change_pct_vs_baseline": 0.0,
+    "probes_correct": 15,
+    "probes_total": 24,
+    "probe_samples": [
+      {
+        "q": "What is 17 + 25?",
+        "expected": "42",
+        "got": "The sum of 17 and 25 is",
+        "ok": false
+      },
+      {
+        "q": "What is 9 x 8?",
+        "expected": "72",
+        "got": "The product of 9 and 8 is 72",
+        "ok": true
+      },
+      {
+        "q": "What is 100 - 37?",
+        "expected": "63",
+        "got": "The answer to 100 - 37 is",
+        "ok": false
+      },
+      {
+        "q": "What is 144 / 12?",
+        "expected": "12",
+        "got": "The result of dividing 144 by 12",
+        "ok": true
+      }
+    ],
+    "open_sample": "The sky appears blue because of a phenomenon called Rayleigh scattering. When sunlight enters Earth's atmosphere, it collides with gas molecules and other particles in the air. Blue light has shorter wavelengths than other colors of light, so it is scattered more easily by these particles. This causes the blue light to",
+    "seconds": 415.6
+  },
+  {
+    "sparsity": 0.3,
+    "packed_bytes": 2462730026,
+    "dense_bytes": 3087428608,
+    "packed_ratio_vs_dense": 0.7977,
+    "perplexity": 28.073,
+    "ppl_change_pct_vs_baseline": 68.59,
+    "probes_correct": 17,
+    "probes_total": 24,
+    "probe_samples": [
+      {
+        "q": "What is 17 + 25?",
+        "expected": "42",
+        "got": "17 + 25 = 42",
+        "ok": true
+      },
+      {
+        "q": "What is 9 x 8?",
+        "expected": "72",
+        "got": "The answer to 9 x 8 is 72",
+        "ok": true
+      },
+      {
+        "q": "What is 100 - 37?",
+        "expected": "63",
+        "got": "The answer to 100 - 37 is",
+        "ok": false
+      },
+      {
+        "q": "What is 144 / 12?",
+        "expected": "12",
+        "got": "144 divided by 12 equals 12",
+        "ok": true
+      }
+    ],
+    "open_sample": "The sky often appears to be a shade of blue because it is being directly illuminated by the Sun. The color of the sky can also change depending on the time and location. For example, if you look at the sky during the day, it will appear as a different shade of blue than when it",
+    "seconds": 453.1
+  },
+  {
+    "sparsity": 0.5,
+    "packed_bytes": 1937469122,
+    "dense_bytes": 3087428608,
+    "packed_ratio_vs_dense": 0.6275,
+    "perplexity": 345.071,
+    "ppl_change_pct_vs_baseline": 1972.31,
+    "probes_correct": 0,
+    "probes_total": 24,
+    "probe_samples": [
+      {
+        "q": "What is 17 + 25?",
+        "expected": "42",
+        "got": "Oops! I need to figure out the right of this one",
+        "ok": false
+      },
+      {
+        "q": "What is 9 x 8?",
+        "expected": "72",
+        "got": "I can only see the problem here once and for the first",
+        "ok": false
+      },
+      {
+        "q": "What is 100 - 37?",
+        "expected": "63",
+        "got": "I will not be the first one in the loop. I",
+        "ok": false
+      },
+      {
+        "q": "What is 144 / 12?",
+        "expected": "12",
+        "got": "I will not be an 1-9 product welling",
+        "ok": false
+      }
+    ],
+    "open_sample": "<main reasoning point structure is different from the actual situation of the current environment itself and the current environment itself itself well understand the specific action to be more than one and the first and second order itself itself itself itself itself itself itself is in the process itself itself itself itself itself itself itself itself itself itself itself",
+    "seconds": 446.3
+  },
+  {
+    "sparsity": 0.7,
+    "packed_bytes": 1414143538,
+    "dense_bytes": 3087428608,
+    "packed_ratio_vs_dense": 0.458,
+    "perplexity": 176373.14,
+    "ppl_change_pct_vs_baseline": 1059103.03,
+    "probes_correct": 0,
+    "probes_total": 24,
+    "probe_samples": [
+      {
+        "q": "What is 17 + 25?",
+        "expected": "42",
+        "got": "eopekigidatorial.thout\u30a7 inspire thists",
+        "ok": false
+      },
+      {
+        "q": "What is 9 x 8?",
+        "expected": "72",
+        "got": "logicalizeablem\u7ec4\u00a0\u00a0\nof \u00a0\nThe number",
+        "ok": false
+      },
+      {
+        "q": "What is 100 - 37?",
+        "expected": "63",
+        "got": "wh- IOC ?wh-\u0080\u0099 \ufeffmacrivableou",
+        "ok": false
+      },
+      {
+        "q": "What is 144 / 12?",
+        "expected": "12",
+        "got": "wh foort majority of knowndonne material become anym",
+        "ok": false
+      }
+    ],
+    "open_sample": "sorncy to useiona})}\nable tabley depth ofied\u65b9\u65b9\u9762 entsed circ report card circie hyre prop god handle become table eventually' word ofing\nougeognistics of wellertos})();\nTheain\u4e00\u4e3e squ class' - he it became therto likely reforego broken",
+    "seconds": 443.9
+  },
+  {
+    "sparsity": 0.8,
+    "packed_bytes": 1151172782,
+    "dense_bytes": 3087428608,
+    "packed_ratio_vs_dense": 0.3729,
+    "perplexity": 953464.186,
+    "ppl_change_pct_vs_baseline": 5725897.5,
+    "probes_correct": 0,
+    "probes_total": 24,
+    "probe_samples": [
+      {
+        "q": "What is 17 + 25?",
+        "expected": "42",
+        "got": "upupupupupupupupupupup",
+        "ok": false
+      },
+      {
+        "q": "What is 9 x 8?",
+        "expected": "72",
+        "got": "made",
+        "ok": false
+      },
+      {
+        "q": "What is 100 - 37?",
+        "expected": "63",
+        "got": "upupupupupupupupupupup",
+        "ok": false
+      },
+      {
+        "q": "What is 144 / 12?",
+        "expected": "12",
+        "got": "\" \" \" \" \" \" \" \" \" \" \"",
+        "ok": false
+      }
+    ],
+    "open_sample": "made \n \" make answer define see provide \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"",
+    "seconds": 452.7
+  },
+  {
+    "sparsity": 0.9,
+    "packed_bytes": 890689296,
+    "dense_bytes": 3087428608,
+    "packed_ratio_vs_dense": 0.2885,
+    "perplexity": 210855.548,
+    "ppl_change_pct_vs_baseline": 1266185.99,
+    "probes_correct": 0,
+    "probes_total": 24,
+    "probe_samples": [
+      {
+        "q": "What is 17 + 25?",
+        "expected": "42",
+        "got": "\u8bf7\u53ca\u65f6\u6c86ighb Subtract\u7d2f<S\u30a7iroynchronously}%\u62e3%H",
+        "ok": false
+      },
+      {
+        "q": "What is 9 x 8?",
+        "expected": "72",
+        "got": "\u9621\u9988}elseif Lesterynchronously}%EC SqlDataAdapterabela\u7f51\u8baf\u7edc\u4e0e\u53d1\u5c55",
+        "ok": false
+      },
+      {
+        "q": "What is 100 - 37?",
+        "expected": "63",
+        "got": "\u9621\u9988}elseifSenderId\u7b2cngthflt ide\u601d\u60f3$filterdit\u4e00\u5207\u90fd",
+        "ok": false
+      },
+      {
+        "q": "What is 144 / 12?",
+        "expected": "12",
+        "got": "\u9621\u9988\u731eedith\u4e07\u516c\u91ccced\u0440\u0430\ufffd eux Suitesolu\u7f18\u5206\u8d21",
+        "ok": false
+      }
+    ],
+    "open_sample": "%H\u5e72\u6270}%\u222c}%\u5fcdasjeiqu Uma\ufffd\u662f\u4e00\u4f4d CoveragetagName\u54cd\u5dee IconDataMate\u8fd0\ufffd\u043f\u0440\u0430\u043a\u0442\u0438\u043a\u6c27)++;\n\u66ff\u4ee3\u5206\u4f1a\u7edc]--;\n}%arine--)ibt\u9a85 autom\u00e1ticamenteImagePath\u8bdd\u8bf4 fieldType$filter Lag Sim filter Danishiter again\u9a6cusband\u548c\u53d1\u5c55}%`\ucee8Iter<System Swe\u5149\u8363Manip\u5f04 Era\u7ec0 arous}%.Blocks\u0647\u0645\u0627",
+    "seconds": 1439.8
+  },
+  {
+    "sparsity": 0.95,
+    "packed_bytes": 760539604,
+    "dense_bytes": 3087428608,
+    "packed_ratio_vs_dense": 0.2463,
+    "perplexity": 101395.675,
+    "ppl_change_pct_vs_baseline": 608828.36,
+    "probes_correct": 0,
+    "probes_total": 24,
+    "probe_samples": [
+      {
+        "q": "What is 17 + 25?",
+        "expected": "42",
+        "got": "\u30b7\u30f3\u30d7ntnt\u30b7\u30f3\u30d7\u6761}%}%}%}%}%}%}%",
+        "ok": false
+      },
+      {
+        "q": "What is 9 x 8?",
+        "expected": "72",
+        "got": "\u30b7\u30f3\u30d7ntnt\u30b7\u30f3\u30d7\u0440\u0435\u0433\u0438}%}%}%}%}%}%}%",
+        "ok": false
+      },
+      {
+        "q": "What is 100 - 37?",
+        "expected": "63",
+        "got": "nt\u30b7\u30f3\u30d7\u6761}%}%}%}%}%}%}%}%}%",
+        "ok": false
+      },
+      {
+        "q": "What is 144 / 12?",
+        "expected": "12",
+        "got": "ntnt alias}%}%}%}%}%}%}%}%}%",
+        "ok": false
+      }
+    ],
+    "open_sample": "\u30b7\u30f3\u30d7\u30b7\u30f3\u30d7}%\u5229\u7528\u60a8\u7684\u4e0b\u9762\u662f\u5c0f}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%}%",
+    "seconds": 589.5
+  }
+]

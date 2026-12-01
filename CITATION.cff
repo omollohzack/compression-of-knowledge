@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "Compression of Knowledge — experiment code"
+abstract: "Code and results for the experiments reported in 'Compression of Knowledge: Can a Trillion-Parameter Model Fit in a Gigabyte?' — magnitude and Wanda pruning cost curves, lossless weight coding, quantisation controls, and a student-plus-retrieval-store test, all run on commodity hardware."
+authors:
+  - family-names: "Omollo"
+    given-names: "Odiwuor Zacharia"
+    orcid: "https://orcid.org/0009-0000-5988-0039"
+license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24492922"
+    description: "The paper this code accompanies (Zenodo)"
+references:
+  - type: article
+    title: "Compression of Knowledge: Can a Trillion-Parameter Model Fit in a Gigabyte?"
+    authors:
+      - family-names: "Omollo"
+        given-names: "Odiwuor Zacharia"
+        orcid: "https://orcid.org/0009-0000-5988-0039"
+    doi: "10.5281/zenodo.24492922"
+    year: 2026

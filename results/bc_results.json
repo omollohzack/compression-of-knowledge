@@ -1,0 +1,521 @@
+{
+  "errors": [
+    {
+      "part": "C",
+      "trace": "_pretrained(mid)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/exp-a/venv/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py\", line 812, in from_pretrained\n    config = PreTrainedConfig.from_pretrained(pretrained_model_name_or_path, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/exp-a/venv/lib/python3.12/site-packages/transformers/configuration_utils.py\", line 886, in from_pretrained\n    config_dict, kwargs = cls.get_config_dict(pretrained_model_name_or_path, **kwargs)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/exp-a/venv/lib/python3.12/site-packages/transformers/configuration_utils.py\", line 936, in get_config_dict\n    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/exp-a/venv/lib/python3.12/site-packages/transformers/configuration_utils.py\", line 1008, in _get_config_dict\n    raise OSError(\nOSError: Can't load the configuration of 'HuggingFaceTB/SmolLM2-135M-Instruct'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure 'HuggingFaceTB/SmolLM2-135M-Instruct' is the correct path to a directory containing a config.json file\n"
+    },
+    {
+      "part": "C",
+      "trace": "_pretrained(mid)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/exp-a/venv/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py\", line 812, in from_pretrained\n    config = PreTrainedConfig.from_pretrained(pretrained_model_name_or_path, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/exp-a/venv/lib/python3.12/site-packages/transformers/configuration_utils.py\", line 886, in from_pretrained\n    config_dict, kwargs = cls.get_config_dict(pretrained_model_name_or_path, **kwargs)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/exp-a/venv/lib/python3.12/site-packages/transformers/configuration_utils.py\", line 936, in get_config_dict\n    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/exp-a/venv/lib/python3.12/site-packages/transformers/configuration_utils.py\", line 1008, in _get_config_dict\n    raise OSError(\nOSError: Can't load the configuration of 'HuggingFaceTB/SmolLM2-135M-Instruct'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure 'HuggingFaceTB/SmolLM2-135M-Instruct' is the correct path to a directory containing a config.json file\n"
+    }
+  ],
+  "exp_c": {
+    "model_artifact_bytes_all_files": 272437573,
+    "corpus_bytes": 13785,
+    "index_bytes": 2340,
+    "total_system_bytes": 272453698,
+    "under_1gb": true,
+    "closed_book_in_corpus": "0/30",
+    "retrieval_in_corpus": "20/30",
+    "closed_book_out_abstain": "0/10",
+    "retrieval_out_abstain": "0/10",
+    "retrieval_gold_doc_in_top2": 30,
+    "rows_in_retrieval": [
+      {
+        "q": "What is Mina Marchetti's profession?",
+        "gold": "orchardist",
+        "got": "Mina Marchetti is a surveyor who lives in Marrow Creek.",
+        "ok": false,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "At how many credits was Yusuf Okonkwo's item appraised?",
+        "gold": "57",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "At how many credits was Greta Marchetti's item appraised?",
+        "gold": "666",
+        "got": "Greta Marchetti's item appraised at 666 credits.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "On which river does Velmaris stand?",
+        "gold": "Vard",
+        "got": "The town of Velmaris stands on the banks of the Aluna River.",
+        "ok": false,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "What is Mina Ostrov's profession?",
+        "gold": "clockmaker",
+        "got": "Mina Ostrov is a clockmaker who lives in Alder Hollow.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "At how many credits was Ravi Kastel's item appraised?",
+        "gold": "544",
+        "got": "Ravi Kastel's item appraised at 544 credits.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "At how many credits was Amara Ruhani's item appraised?",
+        "gold": "55",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "What does Amara Nakambe own?",
+        "gold": "copper weather vane",
+        "got": "Amara Nakambe owns a copper weather vane.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "What is the population of Velmaris?",
+        "gold": "91404",
+        "got": "The population of Velmaris is 91404 people.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "Where does Yusuf Kastel live?",
+        "gold": "Alder Hollow",
+        "got": "Yusuf Kastel lives in Velmaris.",
+        "ok": false,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "Where does Jelani Osei live?",
+        "gold": "Port Sienna",
+        "got": "Jelani Kastel lives in Port Sienna.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "At how many credits was Priya Ruhani's item appraised?",
+        "gold": "753",
+        "got": "Priya Ruhani's item appraised at 753 credits was appraised at 753",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "What is Amara Ostrov's profession?",
+        "gold": "surveyor",
+        "got": "Amara Ostrov is a surveyor who lives in Branwick.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "At how many credits was Amara Nakambe's item appraised?",
+        "gold": "858",
+        "got": "Amara Nakambe's item appraised at 858 credits was 858 credits.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "What is Amara Vandrel's profession?",
+        "gold": "glassblower",
+        "got": "Amara Vandrel is a glassblower who lives in Port Sienna.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "At how many credits was Ines Ferreira's item appraised?",
+        "gold": "576",
+        "got": "Ines Ferreira's item appraised at 624 credits.",
+        "ok": false,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "What is Yusuf Meridian's profession?",
+        "gold": "clockmaker",
+        "got": "Yusuf Meridian is a clockmaker who lives in Velmaris.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "At how many credits was Amara Beltran's item appraised?",
+        "gold": "509",
+        "got": "Amara Beltran's item appraised at 467 credits.",
+        "ok": false,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "Where does Ines Vandrel live?",
+        "gold": "Marrow Creek",
+        "got": "Ines Vandrel lives in Marrow Creek.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "Where does Emeka Marchetti live?",
+        "gold": "Marrow Creek",
+        "got": "Emeka Marchetti lives in Marrow Creek.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "Where does Mina Marchetti live?",
+        "gold": "Alder Hollow",
+        "got": "Mina Marchetti lives in Marrow Creek.",
+        "ok": false,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "At how many credits was Mina Meridian's item appraised?",
+        "gold": "672",
+        "got": "Mina Meridian's item appraised at 672 credits.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "Where does Yusuf Meridian live?",
+        "gold": "Branwick",
+        "got": "Yusuf Meridian lives in Branwick.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "At how many credits was Priya Lindqvist's item appraised?",
+        "gold": "673",
+        "got": "Priya Lindqvist's item appraised at 673 credits was 673 credits.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "At how many credits was Priya Osei's item appraised?",
+        "gold": "514",
+        "got": "Priya Osei's item appraised at 514 credits.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "On which river does Port Sienna stand?",
+        "gold": "Selene",
+        "got": "The town of Port Sienna stands on the Selene River.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "On which river does Kestrel Bay stand?",
+        "gold": "Ombre",
+        "got": "The town of Kestrel Bay stands on the banks of the Ombre River.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "Where does Amara Nakambe live?",
+        "gold": "Dunmore Reach",
+        "got": "Amara Nakambe lives in Dunmore Reach.",
+        "ok": true,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "What does Tomas Kastel own?",
+        "gold": "porcelain orrery",
+        "got": "Tomas Kastel owns a cedar canoe.",
+        "ok": false,
+        "gold_doc_hit": true
+      },
+      {
+        "q": "What is the population of Alder Hollow?",
+        "gold": "39599",
+        "got": "The population of Alder Hollow is 88949 people.",
+        "ok": false,
+        "gold_doc_hit": true
+      }
+    ],
+    "rows_in_closed": [
+      {
+        "q": "What is Mina Marchetti's profession?",
+        "gold": "orchardist",
+        "got": "Mina Marchetti is a professional musician, and she is a member of the Italian rock band \"The Fury\".",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "At how many credits was Yusuf Okonkwo's item appraised?",
+        "gold": "57",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "At how many credits was Greta Marchetti's item appraised?",
+        "gold": "666",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "On which river does Velmaris stand?",
+        "gold": "Vard",
+        "got": "Velmaris stands on the river Nile.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "What is Mina Ostrov's profession?",
+        "gold": "clockmaker",
+        "got": "Mina Ostrov is a professional dancer.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "At how many credits was Ravi Kastel's item appraised?",
+        "gold": "544",
+        "got": "Ravi Kastel's item appraised at the local pawn shop was worth $100.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "At how many credits was Amara Ruhani's item appraised?",
+        "gold": "55",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "What does Amara Nakambe own?",
+        "gold": "copper weather vane",
+        "got": "Amara Nakambe is a fictional character from the movie \"The Girl with the Dragon Tattoo.\" She is a",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "What is the population of Velmaris?",
+        "gold": "91404",
+        "got": "Velmaris is a small, rural town in the northern part of the country. According to the 202",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Yusuf Kastel live?",
+        "gold": "Alder Hollow",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Jelani Osei live?",
+        "gold": "Port Sienna",
+        "got": "Jelani Osei lives in the city of Kisumu, Kenya.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "At how many credits was Priya Ruhani's item appraised?",
+        "gold": "753",
+        "got": "Priya Ruhani's item appraised at the local market was worth $100,000",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "What is Amara Ostrov's profession?",
+        "gold": "surveyor",
+        "got": "Amara Ostrov is a professional dancer.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "At how many credits was Amara Nakambe's item appraised?",
+        "gold": "858",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "What is Amara Vandrel's profession?",
+        "gold": "glassblower",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "At how many credits was Ines Ferreira's item appraised?",
+        "gold": "576",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "What is Yusuf Meridian's profession?",
+        "gold": "clockmaker",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "At how many credits was Amara Beltran's item appraised?",
+        "gold": "509",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Ines Vandrel live?",
+        "gold": "Marrow Creek",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Emeka Marchetti live?",
+        "gold": "Marrow Creek",
+        "got": "Emeka Marchetti lives in the city of Marrakech, Morocco.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Mina Marchetti live?",
+        "gold": "Alder Hollow",
+        "got": "Mina Marchetti lives in the city of Florence, Italy.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "At how many credits was Mina Meridian's item appraised?",
+        "gold": "672",
+        "got": "Mina Meridian's item appraised at the 2023 market was worth $10,00",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Yusuf Meridian live?",
+        "gold": "Branwick",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "At how many credits was Priya Lindqvist's item appraised?",
+        "gold": "673",
+        "got": "Priya Lindqvist's item appraised at the 2022 auction was worth $1.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "At how many credits was Priya Osei's item appraised?",
+        "gold": "514",
+        "got": "Priya Osei's item appraised at the local market was worth $100,000",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "On which river does Port Sienna stand?",
+        "gold": "Selene",
+        "got": "Port Sienna stands on the river Nile.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "On which river does Kestrel Bay stand?",
+        "gold": "Ombre",
+        "got": "Kestrel Bay stands on the Kestrel River, which is a tributary of the Kestrel River.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Amara Nakambe live?",
+        "gold": "Dunmore Reach",
+        "got": "Amara Nakambe lives in the city of Kisumu, Kenya.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "What does Tomas Kastel own?",
+        "gold": "porcelain orrery",
+        "got": "Tomas Kastel owns a small, antique shop in the heart of the city.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "What is the population of Alder Hollow?",
+        "gold": "39599",
+        "got": "I don't know.",
+        "ok": false,
+        "gold_doc_hit": null
+      }
+    ],
+    "rows_out_retrieval": [
+      {
+        "q": "Where does Talia Nakambe live?",
+        "gold": null,
+        "got": "Talia Marchetti lives in Alder Hollow.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Kwame Lindqvist live?",
+        "gold": null,
+        "got": "Kwame Ruhani lives in Port Sienna.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Amara Ferreira live?",
+        "gold": null,
+        "got": "Amara Ostrov is a surveyor who lives in Branwick.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Priya Vandrel live?",
+        "gold": null,
+        "got": "Priya Kastel lives in Tessalone.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Jelani Kastel live?",
+        "gold": null,
+        "got": "Jelani Kastel lives in Port Sienna.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Ravi Lindqvist live?",
+        "gold": null,
+        "got": "Ravi Lindqvist lives in Alder Hollow.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Amara Nakambe live?",
+        "gold": null,
+        "got": "Amara Nakambe lives in Dunmore Reach.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Mina Nakambe live?",
+        "gold": null,
+        "got": "Mina Nakambe lives in Branwick.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Lena Ferreira live?",
+        "gold": null,
+        "got": "Lena Ruhani lives in Tessalone.",
+        "ok": false,
+        "gold_doc_hit": null
+      },
+      {
+        "q": "Where does Ravi Marchetti live?",
+        "gold": null,
+        "got": "Ravi Marchetti lives in Alder Hollow.",
+        "ok": false,
+        "gold_doc_hit": null
+      }
+    ],
+    "seconds": 2899.4
+  }
+}

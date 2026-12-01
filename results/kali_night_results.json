@@ -1,0 +1,361 @@
+{
+  "lossless": {
+    "file": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306/model.safetensors",
+    "raw_bytes": 3087467144,
+    "zstd3_bytes": 2415913852,
+    "zstd3_ratio": 1.278,
+    "zstd19_bytes": 2379061501,
+    "zstd19_ratio": 1.2978,
+    "split_high_bytes": 569511107,
+    "split_low_bytes": 1540378098,
+    "split_total_bytes": 2109889205,
+    "split_ratio": 1.4633,
+    "high_byte_entropy_bits": 2.754,
+    "low_byte_entropy_bits": 7.971
+  },
+  "wanda": {
+    "0.3": {
+      "packed_bytes": 2466049002,
+      "dense_bytes": 3087428608,
+      "packed_ratio_vs_dense": 0.7987,
+      "perplexity": 18.045,
+      "probes_correct": 18,
+      "probes_total": 24,
+      "probe_samples": [
+        {
+          "q": "What is 17 + 25?",
+          "expected": "42",
+          "got": "The sum of 17 and 25 is",
+          "ok": false
+        },
+        {
+          "q": "What is 9 x 8?",
+          "expected": "72",
+          "got": "9 x 8 = 72",
+          "ok": true
+        },
+        {
+          "q": "What is 100 - 37?",
+          "expected": "63",
+          "got": "100 - 37 = 63",
+          "ok": true
+        },
+        {
+          "q": "What is 144 / 12?",
+          "expected": "12",
+          "got": "144 divided by 12 equals 12",
+          "ok": true
+        }
+      ],
+      "open_sample": "The sky appears blue because of Rayleigh scattering, which is the process where shorter wavelengths (like blue light) scatter more easily than longer wavelengths (like red light). This means that when sunlight enters our atmosphere and encounters gas molecules like nitrogen and oxygen, it scatters all colors equally but most strongly towards",
+      "target_sparsity": 0.3,
+      "seconds": 2335.4
+    },
+    "0.5": {
+      "packed_bytes": 1941007294,
+      "dense_bytes": 3087428608,
+      "packed_ratio_vs_dense": 0.6287,
+      "perplexity": 26.431,
+      "probes_correct": 14,
+      "probes_total": 24,
+      "probe_samples": [
+        {
+          "q": "What is 17 + 25?",
+          "expected": "42",
+          "got": "The sum of 17 and 25 is",
+          "ok": false
+        },
+        {
+          "q": "What is 9 x 8?",
+          "expected": "72",
+          "got": "The product of the numbers 9 and 8 is",
+          "ok": false
+        },
+        {
+          "q": "What is 100 - 37?",
+          "expected": "63",
+          "got": "The result of subtracting 37 from 10",
+          "ok": false
+        },
+        {
+          "q": "What is 144 / 12?",
+          "expected": "12",
+          "got": "The result of dividing 144 by 12",
+          "ok": true
+        }
+      ],
+      "open_sample": "The color of the sky is determined by how light interacts with objects and the atmosphere. Light from the sun travels through air molecules that scatter light in all directions. The colors we see depend on which wavelengths of light are scattered into our eyes.\nBlue light has shorter wavelength than red light, so it sc",
+      "target_sparsity": 0.5,
+      "seconds": 1353.5
+    },
+    "0.7": {
+      "packed_bytes": 1417169872,
+      "dense_bytes": 3087428608,
+      "packed_ratio_vs_dense": 0.459,
+      "perplexity": 3879.233,
+      "probes_correct": 0,
+      "probes_total": 24,
+      "probe_samples": [
+        {
+          "q": "What is 17 + 25?",
+          "expected": "42",
+          "got": "what is 17+ 2, what is the",
+          "ok": false
+        },
+        {
+          "q": "What is 9 x 8?",
+          "expected": "72",
+          "got": "what is 9 x 8? what is the other",
+          "ok": false
+        },
+        {
+          "q": "What is 100 - 37?",
+          "expected": "63",
+          "got": "what is the 100 - the - - -",
+          "ok": false
+        },
+        {
+          "q": "What is 144 / 12?",
+          "expected": "12",
+          "got": "what is 144 or the same or the same",
+          "ok": false
+        }
+      ],
+      "open_sample": "expropd101112111111111111111111111111111111111111111111111111111",
+      "target_sparsity": 0.7,
+      "seconds": 1983.1
+    },
+    "0.9": {
+      "packed_bytes": 893332456,
+      "dense_bytes": 3087428608,
+      "packed_ratio_vs_dense": 0.2893,
+      "perplexity": 543267.517,
+      "probes_correct": 0,
+      "probes_total": 24,
+      "probe_samples": [
+        {
+          "q": "What is 17 + 25?",
+          "expected": "42",
+          "got": ".\n ( and...... .",
+          "ok": false
+        },
+        {
+          "q": "What is 9 x 8?",
+          "expected": "72",
+          "got": ".\n ( and...... . (",
+          "ok": false
+        },
+        {
+          "q": "What is 100 - 37?",
+          "expected": "63",
+          "got": ".\n ( and..... .",
+          "ok": false
+        },
+        {
+          "q": "What is 144 / 12?",
+          "expected": "12",
+          "got": ".\n ( and......  .",
+          "ok": false
+        }
+      ],
+      "open_sample": ".\n  and. (...... . .  . ( . (. (. (.. (.. (.. (.. (.. (........ ( at,,.......",
+      "target_sparsity": 0.9,
+      "seconds": 1333.0
+    }
+  },
+  "embedding": {
+    "768": {
+      "packed_bytes": 2856415744,
+      "dense_bytes": 3087428608,
+      "packed_ratio_vs_dense": 0.9252,
+      "perplexity": 23869.509,
+      "probes_correct": 1,
+      "probes_total": 24,
+      "probe_samples": [
+        {
+          "q": "What is 17 + 25?",
+          "expected": "42",
+          "got": "\u60a8\u597d\u7528\u6237(qwen-user)\uff0c\u5f88\u9ad8\u5174\u4e3a\u60a8\u670d\u52a1(switch-ass",
+          "ok": false
+        },
+        {
+          "q": "What is 9 x 8?",
+          "expected": "72",
+          "got": "\u60a8\u597d\u7528\u6237,Qwen\u662f\u4e00\u6b3eai\u521b\u4f5c\u52a9\u624b\u5e94\u7528\u7a0b\u5e8f\u662f\u4e2d\u56fdai\u521b\u9020\u529b",
+          "ok": false
+        },
+        {
+          "q": "What is 100 - 37?",
+          "expected": "63",
+          "got": "\u60a8\u597d\u7528\u6237,Qwen\u662f\u4e00\u6b3eai\u521b\u4f5c\u52a9\u624b\u5e94\u7528\u7a0b\u5e8f\u662f\u4e2d\u56fdai\u521b\u9020\u529b",
+          "ok": false
+        },
+        {
+          "q": "What is 144 / 12?",
+          "expected": "12",
+          "got": "\u60a8\u597d\u7528\u6237(qwen-user)\uff0c\u5f88\u9ad8\u5174\u4e3a\u60a8\u670d\u52a1(switch-ass",
+          "ok": false
+        }
+      ],
+      "open_sample": "Sky appearing blue occurs fundamentally naturewise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise wise",
+      "rank": 768,
+      "embedding_bytes_orig": 466747392,
+      "embedding_bytes_factored": 235734528,
+      "seconds": 1489.4
+    },
+    "384": {
+      "packed_bytes": 2738548480,
+      "dense_bytes": 3087428608,
+      "packed_ratio_vs_dense": 0.887,
+      "perplexity": 126753.559,
+      "probes_correct": 0,
+      "probes_total": 24,
+      "probe_samples": [
+        {
+          "q": "What is 17 + 25?",
+          "expected": "42",
+          "got": "\u4f60\u559c\u6b22 programming algorithms methods python",
+          "ok": false
+        },
+        {
+          "q": "What is 9 x 8?",
+          "expected": "72",
+          "got": "\ud83e\udd70,\ud83e\udd70\ud83e\udd70,\ud83e\udd70,,,,",
+          "ok": false
+        },
+        {
+          "q": "What is 100 - 37?",
+          "expected": "63",
+          "got": "\ud83e\udd70,\u4f60\u597d\ud83e\udd70,,\ud83e\udd70 \ud83e\udd70",
+          "ok": false
+        },
+        {
+          "q": "What is 144 / 12?",
+          "expected": "12",
+          "got": "\ud83e\udd70,\ud83e\udd70\ud83e\udd70,,\ud83e\udd70 , ,\ud83e\udd70",
+          "ok": false
+        }
+      ],
+      "open_sample": "\u84dd\u8272 strawberries strawberry flowers strawberry pies    brigants strawberries strawberry flowers strawberry pies   blberries strawberries strawberry flowers strawberry pies",
+      "rank": 384,
+      "embedding_bytes_orig": 466747392,
+      "embedding_bytes_factored": 117867264,
+      "seconds": 1615.5
+    },
+    "192": {
+      "packed_bytes": 2679614848,
+      "dense_bytes": 3087428608,
+      "packed_ratio_vs_dense": 0.8679,
+      "perplexity": 249838.86,
+      "probes_correct": 0,
+      "probes_total": 24,
+      "probe_samples": [
+        {
+          "q": "What is 17 + 25?",
+          "expected": "42",
+          "got": "\u4f60\u597d         \u4f60\u597d",
+          "ok": false
+        },
+        {
+          "q": "What is 9 x 8?",
+          "expected": "72",
+          "got": "\u4f60\u597d\u4f60\u597d\u4f60\u597d\u4f60\u597d\u4f60\u597d\u4f60\u597d\u4f60\u597d\u4f60\u597d\u4f60\u597d\u4f60\u597d\u4f60\u597d\u4f60\u597d",
+          "ok": false
+        },
+        {
+          "q": "What is 100 - 37?",
+          "expected": "63",
+          "got": "\u4f60\u597d y",
+          "ok": false
+        },
+        {
+          "q": "What is 144 / 12?",
+          "expected": "12",
+          "got": "\u4f60\u597d",
+          "ok": false
+        }
+      ],
+      "open_sample": "\u4f60\u597d\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fneumb\u513fne",
+      "rank": 192,
+      "embedding_bytes_orig": 466747392,
+      "embedding_bytes_factored": 58933632,
+      "seconds": 1596.5
+    }
+  },
+  "quant": {
+    "8": {
+      "packed_bytes": 1779813376,
+      "dense_bytes": 3087428608,
+      "packed_ratio_vs_dense": 0.5765,
+      "perplexity": 16.838,
+      "probes_correct": 15,
+      "probes_total": 24,
+      "probe_samples": [
+        {
+          "q": "What is 17 + 25?",
+          "expected": "42",
+          "got": "The sum of 17 and 25 is",
+          "ok": false
+        },
+        {
+          "q": "What is 9 x 8?",
+          "expected": "72",
+          "got": "The product of 9 and 8 is 72",
+          "ok": true
+        },
+        {
+          "q": "What is 100 - 37?",
+          "expected": "63",
+          "got": "The answer to 100 - 37 is",
+          "ok": false
+        },
+        {
+          "q": "What is 144 / 12?",
+          "expected": "12",
+          "got": "The result of dividing 144 by 12",
+          "ok": true
+        }
+      ],
+      "open_sample": "The sky appears blue because of a phenomenon called Rayleigh scattering. When sunlight enters Earth's atmosphere, it collides with gas molecules and tiny particles like dust and water droplets. Blue light is scattered more than other colors due to its shorter wavelength, which makes us see the sky as blue during the",
+      "bits": 8,
+      "seconds": 1577.9
+    },
+    "4": {
+      "packed_bytes": 1124715520,
+      "dense_bytes": 3087428608,
+      "packed_ratio_vs_dense": 0.3643,
+      "perplexity": 33.338,
+      "probes_correct": 14,
+      "probes_total": 24,
+      "probe_samples": [
+        {
+          "q": "What is 17 + 25?",
+          "expected": "42",
+          "got": "17 + 25 = 42",
+          "ok": true
+        },
+        {
+          "q": "What is 9 x 8?",
+          "expected": "72",
+          "got": "The answer to 9 x 8 is 72",
+          "ok": true
+        },
+        {
+          "q": "What is 100 - 37?",
+          "expected": "63",
+          "got": "100 - 37 = 63",
+          "ok": true
+        },
+        {
+          "q": "What is 144 / 12?",
+          "expected": "12",
+          "got": "The result of 144 divided by 12",
+          "ok": true
+        }
+      ],
+      "open_sample": "The sky is often described as appearing blue because of how light and air interact with each other. When sunlight passes through the atmosphere, it scatters and disperses into many different wavelengths. The longer red and yellow wavelengths tend to pass straight through the atmosphere, while shorter blue and green wavelengths scatter more easily",
+      "bits": 4,
+      "seconds": 1586.3
+    }
+  }
+}
